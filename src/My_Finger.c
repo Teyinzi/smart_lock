@@ -103,7 +103,7 @@ static uint8_t u_Pop_Buf_Ring(uint8_t *p_Byte) {
 }
 
 /**
- * @brief 进行数据帧接收,如果数据帧正确返回1,数据帧错误返回0
+ * @brief 进行数据帧接收,如果数据帧正确返回1,,数据帧错误返回0
  *
  * @param p_Buf_Pack
  * @param p_Byte
