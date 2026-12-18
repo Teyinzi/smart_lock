@@ -1,0 +1,23 @@
+CompileFlags:
+  Add:
+    - -D@interrupt=
+    - -D@eeprom=
+    - -D@far=
+    - -D@near=
+    - -D@svl=
+  Remove: []
+
+Diagnostics:
+  UnusedIncludes: None
+  MissingIncludes: None
+    # UnusedIncludes: Strict
+
+# Suppress:
+#     - ""
+
+Index:
+  Background: Build
+
+Completion:
+  AllScopes: true
+  HeaderInsertion: IWYU

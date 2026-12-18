@@ -1,0 +1,28 @@
+BasedOnStyle: LLVM
+IndentWidth: 4
+TabWidth: 4
+
+#缩进和对齐都尽量使用 Tab
+UseTab: Always
+
+#大括号跟在语句后面，不另起一行。
+BreakBeforeBraces: Attach
+
+
+# 允许单行的 if
+AllowShortIfStatementsOnASingleLine: AllIfsAndElse
+
+# 允许短代码块放在一行
+AllowShortBlocksOnASingleLine: Always
+
+# 允许短函数放在一行
+AllowShortFunctionsOnASingleLine: All
+
+#尽量把多个参数塞进同一行
+BinPackArguments: true
+
+#换行后对齐到左括号 `(` 后面
+AlignAfterOpenBracket: Align
+
+# 行宽，可按你的习惯调整
+ColumnLimit: 200
