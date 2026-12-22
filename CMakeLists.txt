@@ -32,7 +32,8 @@ set(CMAKE_C_FLAGS_DEBUG "-g -O0")
 # 头文件搜索目录（等价于命令行的 -I）。
 # ${PROJECT_SOURCE_DIR} 是 cmake 自带变量 = 项目根目录，写它就不用写死 D:/ 绝对路径
 include_directories(${PROJECT_SOURCE_DIR}/inc
-	${PROJECT_SOURCE_DIR}/src/STM8L15x_StdPeriph_Driver/inc
+	${PROJECT_SOURCE_DIR}/STM8L15x_StdPeriph_Driver/inc
+	C:/msys64/ucrt64/include
 )
 
 # 宏定义（等价于命令行的 -D）
@@ -44,7 +45,7 @@ add_definitions(
 )
 
 # 下面列出参与编译的所有 .c 文件
-add_executable(mock_test
+add_executable(My_Test
 	main.c # 程序入口 int main(void)
 	mock_spl.c # 【模拟专用】STM8 标准库函数的假实现
 	src/My_Usart.c

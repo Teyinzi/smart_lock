@@ -1,6 +1,8 @@
 #ifndef MY_OTHER_H
 #define MY_OTHER_H
-#include "stm8l15x.h"
+
+#include <stdint.h>
+
 extern volatile uint16_t systick;
 extern volatile uint8_t g_touch_wake_flag;
 extern volatile uint8_t g_finger_started;

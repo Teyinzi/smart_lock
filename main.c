@@ -1,9 +1,6 @@
 #include "My_Other.h"
 
-#include "My_I2C_TCH.h"
 
-#include <stdio.h>
-#include <string.h>
 
 
 int main(void) {

@@ -1,0 +1,50 @@
+[
+{
+  "directory": "D:/MY_EMBEDDED/1_MY_PROJECT/smart_lock/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -DMOCK_PC -DSTM8L05X_HD_VL -D__CSMC__ -ID:/MY_EMBEDDED/1_MY_PROJECT/smart_lock/inc -ID:/MY_EMBEDDED/1_MY_PROJECT/smart_lock/STM8L15x_StdPeriph_Driver/inc -g -O0 -std=gnu99   -D_asm(x)= -o CMakeFiles\\My_Test.dir\\main.c.obj -c D:\\MY_EMBEDDED\\1_MY_PROJECT\\smart_lock\\main.c",
+  "file": "D:/MY_EMBEDDED/1_MY_PROJECT/smart_lock/main.c",
+  "output": "D:/MY_EMBEDDED/1_MY_PROJECT/smart_lock/build/CMakeFiles/My_Test.dir/main.c.obj"
+},
+{
+  "directory": "D:/MY_EMBEDDED/1_MY_PROJECT/smart_lock/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -DMOCK_PC -DSTM8L05X_HD_VL -D__CSMC__ -ID:/MY_EMBEDDED/1_MY_PROJECT/smart_lock/inc -ID:/MY_EMBEDDED/1_MY_PROJECT/smart_lock/STM8L15x_StdPeriph_Driver/inc -g -O0 -std=gnu99   -D_asm(x)= -o CMakeFiles\\My_Test.dir\\mock_spl.c.obj -c D:\\MY_EMBEDDED\\1_MY_PROJECT\\smart_lock\\mock_spl.c",
+  "file": "D:/MY_EMBEDDED/1_MY_PROJECT/smart_lock/mock_spl.c",
+  "output": "D:/MY_EMBEDDED/1_MY_PROJECT/smart_lock/build/CMakeFiles/My_Test.dir/mock_spl.c.obj"
+},
+{
+  "directory": "D:/MY_EMBEDDED/1_MY_PROJECT/smart_lock/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -DMOCK_PC -DSTM8L05X_HD_VL -D__CSMC__ -ID:/MY_EMBEDDED/1_MY_PROJECT/smart_lock/inc -ID:/MY_EMBEDDED/1_MY_PROJECT/smart_lock/STM8L15x_StdPeriph_Driver/inc -g -O0 -std=gnu99   -D_asm(x)= -o CMakeFiles\\My_Test.dir\\src\\My_Usart.c.obj -c D:\\MY_EMBEDDED\\1_MY_PROJECT\\smart_lock\\src\\My_Usart.c",
+  "file": "D:/MY_EMBEDDED/1_MY_PROJECT/smart_lock/src/My_Usart.c",
+  "output": "D:/MY_EMBEDDED/1_MY_PROJECT/smart_lock/build/CMakeFiles/My_Test.dir/src/My_Usart.c.obj"
+},
+{
+  "directory": "D:/MY_EMBEDDED/1_MY_PROJECT/smart_lock/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -DMOCK_PC -DSTM8L05X_HD_VL -D__CSMC__ -ID:/MY_EMBEDDED/1_MY_PROJECT/smart_lock/inc -ID:/MY_EMBEDDED/1_MY_PROJECT/smart_lock/STM8L15x_StdPeriph_Driver/inc -g -O0 -std=gnu99   -D_asm(x)= -o CMakeFiles\\My_Test.dir\\src\\My_Beep.c.obj -c D:\\MY_EMBEDDED\\1_MY_PROJECT\\smart_lock\\src\\My_Beep.c",
+  "file": "D:/MY_EMBEDDED/1_MY_PROJECT/smart_lock/src/My_Beep.c",
+  "output": "D:/MY_EMBEDDED/1_MY_PROJECT/smart_lock/build/CMakeFiles/My_Test.dir/src/My_Beep.c.obj"
+},
+{
+  "directory": "D:/MY_EMBEDDED/1_MY_PROJECT/smart_lock/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -DMOCK_PC -DSTM8L05X_HD_VL -D__CSMC__ -ID:/MY_EMBEDDED/1_MY_PROJECT/smart_lock/inc -ID:/MY_EMBEDDED/1_MY_PROJECT/smart_lock/STM8L15x_StdPeriph_Driver/inc -g -O0 -std=gnu99   -D_asm(x)= -o CMakeFiles\\My_Test.dir\\src\\My_Motor.c.obj -c D:\\MY_EMBEDDED\\1_MY_PROJECT\\smart_lock\\src\\My_Motor.c",
+  "file": "D:/MY_EMBEDDED/1_MY_PROJECT/smart_lock/src/My_Motor.c",
+  "output": "D:/MY_EMBEDDED/1_MY_PROJECT/smart_lock/build/CMakeFiles/My_Test.dir/src/My_Motor.c.obj"
+},
+{
+  "directory": "D:/MY_EMBEDDED/1_MY_PROJECT/smart_lock/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -DMOCK_PC -DSTM8L05X_HD_VL -D__CSMC__ -ID:/MY_EMBEDDED/1_MY_PROJECT/smart_lock/inc -ID:/MY_EMBEDDED/1_MY_PROJECT/smart_lock/STM8L15x_StdPeriph_Driver/inc -g -O0 -std=gnu99   -D_asm(x)= -o CMakeFiles\\My_Test.dir\\src\\My_Finger.c.obj -c D:\\MY_EMBEDDED\\1_MY_PROJECT\\smart_lock\\src\\My_Finger.c",
+  "file": "D:/MY_EMBEDDED/1_MY_PROJECT/smart_lock/src/My_Finger.c",
+  "output": "D:/MY_EMBEDDED/1_MY_PROJECT/smart_lock/build/CMakeFiles/My_Test.dir/src/My_Finger.c.obj"
+},
+{
+  "directory": "D:/MY_EMBEDDED/1_MY_PROJECT/smart_lock/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -DMOCK_PC -DSTM8L05X_HD_VL -D__CSMC__ -ID:/MY_EMBEDDED/1_MY_PROJECT/smart_lock/inc -ID:/MY_EMBEDDED/1_MY_PROJECT/smart_lock/STM8L15x_StdPeriph_Driver/inc -g -O0 -std=gnu99   -D_asm(x)= -o CMakeFiles\\My_Test.dir\\src\\My_Other.c.obj -c D:\\MY_EMBEDDED\\1_MY_PROJECT\\smart_lock\\src\\My_Other.c",
+  "file": "D:/MY_EMBEDDED/1_MY_PROJECT/smart_lock/src/My_Other.c",
+  "output": "D:/MY_EMBEDDED/1_MY_PROJECT/smart_lock/build/CMakeFiles/My_Test.dir/src/My_Other.c.obj"
+},
+{
+  "directory": "D:/MY_EMBEDDED/1_MY_PROJECT/smart_lock/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -DMOCK_PC -DSTM8L05X_HD_VL -D__CSMC__ -ID:/MY_EMBEDDED/1_MY_PROJECT/smart_lock/inc -ID:/MY_EMBEDDED/1_MY_PROJECT/smart_lock/STM8L15x_StdPeriph_Driver/inc -g -O0 -std=gnu99   -D_asm(x)= -o CMakeFiles\\My_Test.dir\\src\\My_I2C_TCH.c.obj -c D:\\MY_EMBEDDED\\1_MY_PROJECT\\smart_lock\\src\\My_I2C_TCH.c",
+  "file": "D:/MY_EMBEDDED/1_MY_PROJECT/smart_lock/src/My_I2C_TCH.c",
+  "output": "D:/MY_EMBEDDED/1_MY_PROJECT/smart_lock/build/CMakeFiles/My_Test.dir/src/My_I2C_TCH.c.obj"
+}
+]
