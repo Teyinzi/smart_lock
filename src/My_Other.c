@@ -10,6 +10,12 @@
 #include "stm8l15x_tim4.h"
 #include <string.h>
 
+/* MOCK_PC：只有在电脑上模拟编译时才定义这个宏（见 CMakeLists.txt）。
+   真机用 Cosmic 编译时宏不存在，下面这段代码完全不参与，不影响固件。 */
+#ifdef MOCK_PC
+#include <time.h> /* 用标准库 clock() 代替硬件定时器 */
+#endif
+
 volatile uint16_t systick = 0;
 static void CLK_init(void) {
 	CLK_HSEConfig(CLK_HSE_ON);
@@ -70,11 +76,17 @@ static void power(void) {
  * @return uint32_t
  */
 uint16_t get_systick(void) {
+#ifdef MOCK_PC
+	/* PC 模拟：没有 TIM4 中断去累加 systick，改用系统时钟换算毫秒。
+	   这样 delay() 的 while 循环才能正常结束，不会卡死。 */
+	return (uint16_t)(clock() * 1000 / CLOCKS_PER_SEC);
+#else
 	uint16_t tick_tmp;
 	_asm("sim");
 	tick_tmp = systick;
 	_asm("rim");
 	return tick_tmp;
+#endif
 }
 
 /**
@@ -83,10 +95,16 @@ uint16_t get_systick(void) {
  * @param
  */
 void delay(uint16_t ms) {
+#ifdef MOCK_PC
+	/* PC 模拟：没有真实硬件，延时毫无意义，直接跳过。
+	   好处是程序跑得快，方便单步调试业务逻辑。 */
+	(void)ms;
+#else
 	uint16_t start = get_systick();
 	while (get_systick() - start < ms) {
 		_asm("nop"); // 留空操作，避免极端优化删空循环
 	}
+#endif
 }
 /**
  * @brief 进入深度休眠函数
@@ -344,4 +362,3 @@ void v_Main_StateMachine(void) {
 		break;
 	}
 }
-if (condition) { g_sys_state = SYS_SLEEP }

@@ -1,8 +1,0 @@
-{
-    "atlas.modules.includeCompletion": false,
-    "atlas.modules.headerSync": true,
-    "atlas.modules.segfaultGuard": false,
-    "atlas.modules.makefileSync": false,
-    "atlas.modules.fromImportAssist": false,
-    "atlas.modules.pycacheCleanup": false
-}

@@ -19,6 +19,6 @@ uint8_t vFinger_Delate_All(void);
 
 uint8_t vFinger_ADD(uint8_t i);
 
-uint8_t add_finger_process(uint8_t i);
+uint8_t add_finger_process(void);
 
 #endif // MY_FINGER_H

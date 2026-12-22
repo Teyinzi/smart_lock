@@ -1,20 +1,18 @@
 #include "My_Other.h"
-// #include "My_Beep.h"
-// #include "My_Finger.h"
+
 #include "My_I2C_TCH.h"
-// #include "My_Motor.h"
-// #include "stm8l15x_itc.h"
-// #include <stdint.h>
-// #include <string.h>
 
-int main(void)
-{
-    v_All_Init();
+#include <stdio.h>
+#include <string.h>
 
-    while (1)
-    {
-        v_Main_StateMachine();
-    }
+
+int main(void) {
+
+	v_All_Init();
+
+	while (1) {
+		v_Main_StateMachine();
+	}
 }
 
 #ifdef USE_FULL_ASSERT
@@ -26,15 +24,12 @@ int main(void)
  * @param  line: assert_param error line source number
  * @retval None
  */
-static void assert_failed(uint8_t *file, uint32_t line)
-{
-    /* User can add his own implementation to report the file name and line
-       number, ex: printf("Wrong parameters value: file %s on line %d\r\n",
-       file, line) */
+static void assert_failed(uint8_t *file, uint32_t line) {
+	/* User can add his own implementation to report the file name and line
+	   number, ex: printf("Wrong parameters value: file %s on line %d\r\n",
+	   file, line) */
 
-    /* Infinite loop */
-    while (1)
-    {
-    }
+	/* Infinite loop */
+	while (1) {}
 }
 #endif

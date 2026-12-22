@@ -1,0 +1,9 @@
+#include <stdint.h>
+#include <stdio.h>
+
+// 缺哪个硬件函数就补哪个，原文件不动
+void USARTx_SendString(void) { printf("[mock uart send]\n"); }
+void delay(uint16_t ms) {
+	// 简单模拟延时，或者空着
+}
+uint32_t get_systick(void) { return 0; }
