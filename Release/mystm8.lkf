@@ -50,20 +50,23 @@ crtsi0.sm8
 
 # Object files list - section reserved for STVD
 #<BEGIN OBJECT_FILES>
-Release\my_i2c_tch.o
-Release\my_beep.o
-Release\my_usart.o
-Release\my_other.o
-Release\my_finger.o
-Release\stm8l15x_pwr.o
-Release\stm8l15x_tim4.o
 Release\main.o
+Release\My_I2C_TCH.o
+Release\My_Beep.o
+Release\My_Usart.o
+Release\My_Other.o
+Release\My_Finger.o
+Release\My_Motor.o
+Release\password.o
+Release\stm8l15x_it.o
 Release\stm8l15x_clk.o
 Release\stm8l15x_exti.o
 Release\stm8l15x_gpio.o
-Release\stm8l15x_it.o
 Release\stm8l15x_itc.o
+Release\stm8l15x_pwr.o
+Release\stm8l15x_tim4.o
 Release\stm8l15x_usart.o
+Release\stm8l15x_flash.o
 #<END OBJECT_FILES>
 
 

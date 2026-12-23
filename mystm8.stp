@@ -83,7 +83,7 @@ String.100.0=STM8L052R8
 
 [Root.Config.0.Settings.3]
 String.2.0=Compiling $(InputFile)...
-String.3.0=cxstm8 +warn +mods0 -customDebCompat -customOpt-no -customC-pp -customLst -l -isrc $(ToolsetIncOpts) -cl$(IntermPath) -co$(IntermPath) $(InputFile)
+String.3.0=cxstm8 +warn +mods0 -customDebCompat -customOpt-no -customC-pp -customLst -l -isrc -iinc -iSTM8L15x_StdPeriph_Driver\inc $(ToolsetIncOpts) -cl$(IntermPath) -co$(IntermPath) $(InputFile)
 String.4.0=$(IntermPath)$(InputName).$(ObjectExt)
 String.5.0=$(IntermPath)$(InputName).ls
 String.6.0=2026,12,17,1,36,35
@@ -166,7 +166,7 @@ String.100.0=STM8L052R8
 
 [Root.Config.1.Settings.3]
 String.2.0=Compiling $(InputFile)...
-String.3.0=cxstm8 +mods0 -customC-pp -isrc $(ToolsetIncOpts) -cl$(IntermPath) -co$(IntermPath) $(InputFile)
+String.3.0=cxstm8 +mods0 -customC-pp -isrc -iinc -iSTM8L15x_StdPeriph_Driver\inc $(ToolsetIncOpts) -cl$(IntermPath) -co$(IntermPath) $(InputFile)
 String.4.0=$(IntermPath)$(InputName).$(ObjectExt)
 String.5.0=$(IntermPath)$(InputName).ls
 String.6.0=2026,12,16,18,4,46
@@ -220,7 +220,7 @@ String.6.0=2026,11,12,1,49,47
 [Root.Source Files]
 ElemType=Folder
 PathName=Source Files
-Child=Root.Source Files.src\my_i2c_tch.c
+Child=Root.Source Files.main.c
 Next=Root.Include Files
 Config.0=Root.Source Files.Config.0
 Config.1=Root.Source Files.Config.1
@@ -245,7 +245,7 @@ Int.1=0
 
 [Root.Source Files.Config.0.Settings.1]
 String.2.0=Compiling $(InputFile)...
-String.3.0=cxstm8 +warn +mods0 -customDebCompat -customOpt-no -customC-pp -customLst -l -isrc $(ToolsetIncOpts) -cl$(IntermPath) -co$(IntermPath) $(InputFile)
+String.3.0=cxstm8 +warn +mods0 -customDebCompat -customOpt-no -customC-pp -customLst -l -isrc -iinc -iSTM8L15x_StdPeriph_Driver\inc $(ToolsetIncOpts) -cl$(IntermPath) -co$(IntermPath) $(InputFile)
 String.4.0=$(IntermPath)$(InputName).$(ObjectExt)
 String.5.0=$(IntermPath)$(InputName).ls
 String.6.0=2026,12,17,1,36,35
@@ -272,7 +272,7 @@ Int.1=0
 
 [Root.Source Files.Config.1.Settings.1]
 String.2.0=Compiling $(InputFile)...
-String.3.0=cxstm8 +mods0 -customC-pp -isrc $(ToolsetIncOpts) -cl$(IntermPath) -co$(IntermPath) $(InputFile)
+String.3.0=cxstm8 +mods0 -customC-pp -isrc -iinc -iSTM8L15x_StdPeriph_Driver\inc $(ToolsetIncOpts) -cl$(IntermPath) -co$(IntermPath) $(InputFile)
 String.4.0=$(IntermPath)$(InputName).$(ObjectExt)
 String.5.0=$(IntermPath)$(InputName).ls
 String.6.0=2026,12,16,18,4,46
@@ -291,79 +291,94 @@ String.4.0=
 String.5.0=
 String.6.0=2026,11,12,1,49,47
 
-[Root.Source Files.src\my_i2c_tch.c]
-ElemType=File
-PathName=src\my_i2c_tch.c
-Next=Root.Source Files.src\my_beep.c
-
-[Root.Source Files.src\my_beep.c]
-ElemType=File
-PathName=src\my_beep.c
-Next=Root.Source Files.src\my_usart.c
-
-[Root.Source Files.src\my_usart.c]
-ElemType=File
-PathName=src\my_usart.c
-Next=Root.Source Files.src\my_other.c
-
-[Root.Source Files.src\my_other.c]
-ElemType=File
-PathName=src\my_other.c
-Next=Root.Source Files.src\my_finger.c
-
-[Root.Source Files.src\my_finger.c]
-ElemType=File
-PathName=src\my_finger.c
-Next=Root.Source Files.src\stm8l15x_pwr.c
-
-[Root.Source Files.src\stm8l15x_pwr.c]
-ElemType=File
-PathName=src\stm8l15x_pwr.c
-Next=Root.Source Files.src\stm8l15x_tim4.c
-
-[Root.Source Files.src\stm8l15x_tim4.c]
-ElemType=File
-PathName=src\stm8l15x_tim4.c
-Next=Root.Source Files.main.c
-
 [Root.Source Files.main.c]
 ElemType=File
 PathName=main.c
-Next=Root.Source Files.src\stm8l15x_clk.c
+Next=Root.Source Files.src\My_I2C_TCH.c
 
-[Root.Source Files.src\stm8l15x_clk.c]
+[Root.Source Files.src\My_I2C_TCH.c]
 ElemType=File
-PathName=src\stm8l15x_clk.c
-Next=Root.Source Files.src\stm8l15x_exti.c
+PathName=src\My_I2C_TCH.c
+Next=Root.Source Files.src\My_Beep.c
 
-[Root.Source Files.src\stm8l15x_exti.c]
+[Root.Source Files.src\My_Beep.c]
 ElemType=File
-PathName=src\stm8l15x_exti.c
-Next=Root.Source Files.src\stm8l15x_gpio.c
+PathName=src\My_Beep.c
+Next=Root.Source Files.src\My_Usart.c
 
-[Root.Source Files.src\stm8l15x_gpio.c]
+[Root.Source Files.src\My_Usart.c]
 ElemType=File
-PathName=src\stm8l15x_gpio.c
+PathName=src\My_Usart.c
+Next=Root.Source Files.src\My_Other.c
+
+[Root.Source Files.src\My_Other.c]
+ElemType=File
+PathName=src\My_Other.c
+Next=Root.Source Files.src\My_Finger.c
+
+[Root.Source Files.src\My_Finger.c]
+ElemType=File
+PathName=src\My_Finger.c
+Next=Root.Source Files.src\My_Motor.c
+
+[Root.Source Files.src\My_Motor.c]
+ElemType=File
+PathName=src\My_Motor.c
+Next=Root.Source Files.src\password.c
+
+[Root.Source Files.src\password.c]
+ElemType=File
+PathName=src\password.c
 Next=Root.Source Files.src\stm8l15x_it.c
 
 [Root.Source Files.src\stm8l15x_it.c]
 ElemType=File
 PathName=src\stm8l15x_it.c
-Next=Root.Source Files.src\stm8l15x_itc.c
-
-[Root.Source Files.src\stm8l15x_itc.c]
-ElemType=File
-PathName=src\stm8l15x_itc.c
-Next=Root.Source Files.src\stm8l15x_usart.c
-
-[Root.Source Files.src\stm8l15x_usart.c]
-ElemType=File
-PathName=src\stm8l15x_usart.c
 Next=Root.Source Files.stm8_interrupt_vector.c
 
 [Root.Source Files.stm8_interrupt_vector.c]
 ElemType=File
 PathName=stm8_interrupt_vector.c
+Next=Root.Source Files.STM8L15x_StdPeriph_Driver\src\stm8l15x_clk.c
+
+[Root.Source Files.STM8L15x_StdPeriph_Driver\src\stm8l15x_clk.c]
+ElemType=File
+PathName=STM8L15x_StdPeriph_Driver\src\stm8l15x_clk.c
+Next=Root.Source Files.STM8L15x_StdPeriph_Driver\src\stm8l15x_exti.c
+
+[Root.Source Files.STM8L15x_StdPeriph_Driver\src\stm8l15x_exti.c]
+ElemType=File
+PathName=STM8L15x_StdPeriph_Driver\src\stm8l15x_exti.c
+Next=Root.Source Files.STM8L15x_StdPeriph_Driver\src\stm8l15x_gpio.c
+
+[Root.Source Files.STM8L15x_StdPeriph_Driver\src\stm8l15x_gpio.c]
+ElemType=File
+PathName=STM8L15x_StdPeriph_Driver\src\stm8l15x_gpio.c
+Next=Root.Source Files.STM8L15x_StdPeriph_Driver\src\stm8l15x_itc.c
+
+[Root.Source Files.STM8L15x_StdPeriph_Driver\src\stm8l15x_itc.c]
+ElemType=File
+PathName=STM8L15x_StdPeriph_Driver\src\stm8l15x_itc.c
+Next=Root.Source Files.STM8L15x_StdPeriph_Driver\src\stm8l15x_pwr.c
+
+[Root.Source Files.STM8L15x_StdPeriph_Driver\src\stm8l15x_pwr.c]
+ElemType=File
+PathName=STM8L15x_StdPeriph_Driver\src\stm8l15x_pwr.c
+Next=Root.Source Files.STM8L15x_StdPeriph_Driver\src\stm8l15x_tim4.c
+
+[Root.Source Files.STM8L15x_StdPeriph_Driver\src\stm8l15x_tim4.c]
+ElemType=File
+PathName=STM8L15x_StdPeriph_Driver\src\stm8l15x_tim4.c
+Next=Root.Source Files.STM8L15x_StdPeriph_Driver\src\stm8l15x_usart.c
+
+[Root.Source Files.STM8L15x_StdPeriph_Driver\src\stm8l15x_usart.c]
+ElemType=File
+PathName=STM8L15x_StdPeriph_Driver\src\stm8l15x_usart.c
+Next=Root.Source Files.STM8L15x_StdPeriph_Driver\src\stm8l15x_flash.c
+
+[Root.Source Files.STM8L15x_StdPeriph_Driver\src\stm8l15x_flash.c]
+ElemType=File
+PathName=STM8L15x_StdPeriph_Driver\src\stm8l15x_flash.c
 
 [Root.Include Files]
 ElemType=Folder
@@ -391,7 +406,7 @@ Int.1=0
 
 [Root.Include Files.Config.0.Settings.1]
 String.2.0=Compiling $(InputFile)...
-String.3.0=cxstm8 +warn +mods0 -customDebCompat -customOpt-no -customC-pp -customLst -l -isrc $(ToolsetIncOpts) -cl$(IntermPath) -co$(IntermPath) $(InputFile)
+String.3.0=cxstm8 +warn +mods0 -customDebCompat -customOpt-no -customC-pp -customLst -l -isrc -iinc -iSTM8L15x_StdPeriph_Driver\inc $(ToolsetIncOpts) -cl$(IntermPath) -co$(IntermPath) $(InputFile)
 String.4.0=$(IntermPath)$(InputName).$(ObjectExt)
 String.5.0=$(IntermPath)$(InputName).ls
 String.6.0=2026,12,17,1,36,35
@@ -418,7 +433,7 @@ Int.1=0
 
 [Root.Include Files.Config.1.Settings.1]
 String.2.0=Compiling $(InputFile)...
-String.3.0=cxstm8 +mods0 -customC-pp -isrc $(ToolsetIncOpts) -cl$(IntermPath) -co$(IntermPath) $(InputFile)
+String.3.0=cxstm8 +mods0 -customC-pp -isrc -iinc -iSTM8L15x_StdPeriph_Driver\inc $(ToolsetIncOpts) -cl$(IntermPath) -co$(IntermPath) $(InputFile)
 String.4.0=$(IntermPath)$(InputName).$(ObjectExt)
 String.5.0=$(IntermPath)$(InputName).ls
 String.6.0=2026,12,16,18,4,46

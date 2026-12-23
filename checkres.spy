@@ -2,8 +2,8 @@
 ; **        Welcome to ST Visual Debug SPY System               **
 ; ** Copyright STMicroelectronics (c) 1999, all rights reserved **
 ;  Level 1
-;  Date  12/17/26
-;  Time  05:35:11
+;  Date  12/24/26
+;  Time  03:43:11
 ;
-<.\confmenu.cpp:170-05:35:11> 
+<.\confmenu.cpp:170-03:43:11> 
 Error: resource handle has not been restored in .\mainfrm.cpp:3205

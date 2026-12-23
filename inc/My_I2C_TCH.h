@@ -26,8 +26,4 @@ uint8_t TSM12_ReadAllKeys(uint8_t *key_buf);
 
 uint8_t TSM12_GetSingleKey(const uint8_t *key_buf);
 
-uint8_t add_finger_process(void);
-
-// void v_touch_module_infinite_loop_key_search(void);
-
 #endif // MY_I2C_TCH_H
